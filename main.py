@@ -3,8 +3,9 @@
 import os
 
 SENTENCE = (
-    "After you scratched the cat's chin last night and called her the only "
-    "one who wakes you gently, I left this morning's shift to management."
+    "After you spent 1:12 in the morning scratching the cat's chin and "
+    "calling her the only one who wakes you gently, I left today's 6:40 "
+    "shift to management."
 )
 
 
